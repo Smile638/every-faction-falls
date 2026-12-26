@@ -6,13 +6,13 @@ A real-time strategy game about big armies and bigger machines. Build an economy
 
 ## Download and play (Windows)
 
-1. Download the [launcher](https://github.com/Smile638/every-faction-falls/releases/latest/download/EveryFactionFalls-Launcher.exe).
-2. Open it and press **Install**. It puts the game on your computer and an icon on your desktop.
-3. Press **Play**. The launcher also keeps the game up to date.
+1. Open the [latest release](https://github.com/Smile638/every-faction-falls/releases/latest) and download the file ending in **`-windows.zip`**.
+2. Right-click it and choose **Extract All**.
+3. Open the new folder and start **`rtss.exe`**.
 
-Windows may warn you the first time, because the launcher isn't signed: choose *More info*, then *Run anyway*.
+Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*.
 
-You can remove the game again in Windows' settings, under *Apps*. If you'd rather have a plain folder, take the zip from the [latest release](https://github.com/Smile638/every-faction-falls/releases/latest).
+**Updating:** the menu tells you when a newer version is out. Download the new zip and extract it into a new folder. Your maps and settings are kept.
 
 ## Found a bug?
 
